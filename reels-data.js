@@ -16,16 +16,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de introducción a los sistemas informáticos. Objetivo: Explicar la evolución histórica, los niveles conceptuales de un ordenador, los tipos de sistemas informáticos (industriales incluidos), la arquitectura de von Neumann y la secuencia de funcionamiento de la CPU. Turing ayudó a descifrar Enigma."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Introducción a los sistemas…",
 "items": [
-"Objetivo: Explicar la evolución histórica, los niveles conceptuales de un ordenador, los tipos…",
-"Historia: (pregunta de la lista): Babbage (máquina de diferencias 1830 y máquina analítica…",
+"Objetivo: Explicar la evolución histórica, los niveles conceptuales de un…",
+"Historia: (pregunta de la lista): Babbage (máquina de diferencias 1830 y…",
 "Turing ayudó a descifrar Enigma."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Explicar la evolución histórica, los niveles conceptuales de un ordenador, los tipos de sistemas informáticos (industriales incluidos), la arquitectura de von Neumann y la secuencia de funcionamiento de la CPU. La segunda: historia: (pregunta de la lista): Babbage (máquina de diferencias 1830 y máquina analítica: entrada por tarjetas, procesador, unidad de control, salida y memoria), Ada Lovelace (primer programa, números de Bernoulli), ENIAC en los 40 (recableado = programa), UNIVAC I (1951, primer comercial de von Neumann), el PC en los 80 y los sistemas operativos multitarea y multiusuario con interfaz gráfica. Y la tercera: turing ayudó a descifrar Enigma."
+"say": "La primera idea es esta: objetivo: Explicar la evolución histórica, los niveles conceptuales de un ordenador, los tipos de sistemas informáticos (industriales incluidos), la arquitectura de von Neumann y la secuencia de funcionamiento de la CPU. La segunda: historia: (pregunta de la lista): Babbage (máquina de diferencias 1830 y máquina analítica: entrada por tarjetas, procesador, unidad de control, salida y memoria), Ada Lovelace (primer programa, números de Bernoulli), ENIAC en los 40 (recableado = programa), UNIVAC I (1951, primer comercial de von Neumann), el PC en los 80 y los sistemas operativos multitarea y multiusuario con interfaz gráfica. Y la tercera: turing ayudó a descifrar Enigma.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Explicar la evolución histórica, los niveles conceptuales de un ordenador, los tipos…",
+"Historia: (pregunta de la lista): Babbage (máquina de diferencias 1830 y máquina analítica…",
+"Turing ayudó a descifrar Enigma."
+]
 },
 {
 "t": "end",
@@ -55,16 +61,30 @@ window.REELS = [
 "say": "Vamos con hardware, software y el ciclo de ejecución. Un computador es una máquina que ejecuta un programa (software) sobre unos circuitos (hardware). Los componentes de la arquitectura de von Neumann son: CPU (unidad de control + ALU + registros), memoria principal (guarda a la vez datos y programa), buses y dispositivos de entrada/salida."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La unidad de control capta cada instrucción de la memoria, la decodifica y ordena a la ALU que la ejecute con los datos de los registros.",
+"say": "Mira esta figura del tema. La unidad de control capta cada instrucción de la memoria, la decodifica y ordena a la ALU que la ejecute con los datos de los registros."
+},
+{
+"t": "mapa",
+"head": "Hardware, software y el ciclo…",
 "items": [
-"Un computador es una máquina que ejecuta un programa (software) sobre unos circuitos…",
-"Los componentes de la arquitectura de von Neumann son: CPU (unidad de control + ALU +…",
-"La CPU repite sin parar el ciclo de instrucción: captar la instrucción de memoria (el contador…"
+"Un computador es una máquina que ejecuta un programa (software) sobre unos…",
+"Los componentes de la arquitectura de von Neumann son: CPU (unidad de control +…",
+"La CPU repite sin parar el ciclo de instrucción: captar la instrucción de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un computador es una máquina que ejecuta un programa (software) sobre unos circuitos (hardware). La segunda: los componentes de la arquitectura de von Neumann son: CPU (unidad de control + ALU + registros), memoria principal (guarda a la vez datos y programa), buses y dispositivos de entrada/salida. Y la tercera: la CPU repite sin parar el ciclo de instrucción: captar la instrucción de memoria (el contador de programa dice cuál), decodificar qué hay que hacer y ejecutar; después el contador avanza a la siguiente."
+"say": "La primera idea es esta: un computador es una máquina que ejecuta un programa (software) sobre unos circuitos (hardware). La segunda: los componentes de la arquitectura de von Neumann son: CPU (unidad de control + ALU + registros), memoria principal (guarda a la vez datos y programa), buses y dispositivos de entrada/salida. Y la tercera: la CPU repite sin parar el ciclo de instrucción: captar la instrucción de memoria (el contador de programa dice cuál), decodificar qué hay que hacer y ejecutar; después el contador avanza a la siguiente.",
+"_head": "En pocas ideas",
+"_items": [
+"Un computador es una máquina que ejecuta un programa (software) sobre unos circuitos…",
+"Los componentes de la arquitectura de von Neumann son: CPU (unidad de control + ALU +…",
+"La CPU repite sin parar el ciclo de instrucción: captar la instrucción de memoria (el contador…"
+]
 },
 {
 "t": "end",
@@ -94,16 +114,22 @@ window.REELS = [
 "say": "Vamos con unidades de información y órdenes de magnitud. El bit es la unidad mínima (0 o 1); un byte son 8 bits. Cuidado con los prefijos: los comerciales son decimales (1 kB = 1000 B, 1 MB = 10⁶ B), mientras que los binarios usan potencias de 2 (1 KiB = 1024 B, 1 MiB = 2²⁰ B)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Unidades de información y…",
 "items": [
 "El bit es la unidad mínima (0 o 1); un byte son 8 bits.",
-"Cuidado con los prefijos: los comerciales son decimales (1 kB = 1000 B, 1 MB = 10⁶ B)…",
-"Las velocidades de red se miden en bits por segundo (Mbit/s), y los tamaños de archivo, en…"
+"Cuidado con los prefijos: los comerciales son decimales (1 kB = 1000 B, 1 MB =…",
+"Las velocidades de red se miden en bits por segundo (Mbit/s), y los tamaños de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el bit es la unidad mínima (0 o 1); un byte son 8 bits. La segunda: cuidado con los prefijos: los comerciales son decimales (1 kB = 1000 B, 1 MB = 10⁶ B), mientras que los binarios usan potencias de 2 (1 KiB = 1024 B, 1 MiB = 2²⁰ B). Y la tercera: las velocidades de red se miden en bits por segundo (Mbit/s), y los tamaños de archivo, en bytes : de ahí el error típico de un factor 8."
+"say": "La primera idea es esta: el bit es la unidad mínima (0 o 1); un byte son 8 bits. La segunda: cuidado con los prefijos: los comerciales son decimales (1 kB = 1000 B, 1 MB = 10⁶ B), mientras que los binarios usan potencias de 2 (1 KiB = 1024 B, 1 MiB = 2²⁰ B). Y la tercera: las velocidades de red se miden en bits por segundo (Mbit/s), y los tamaños de archivo, en bytes : de ahí el error típico de un factor 8.",
+"_head": "En pocas ideas",
+"_items": [
+"El bit es la unidad mínima (0 o 1); un byte son 8 bits.",
+"Cuidado con los prefijos: los comerciales son decimales (1 kB = 1000 B, 1 MB = 10⁶ B)…",
+"Las velocidades de red se miden en bits por segundo (Mbit/s), y los tamaños de archivo, en…"
+]
 },
 {
 "t": "end",
@@ -131,6 +157,14 @@ window.REELS = [
 "d": 6,
 "cap": "Cada capa oculta los detalles de la inferior.",
 "say": "Vamos con qué es un sistema informático. Un sistema informático son capas que se apoyan unas en otras. Cada capa oculta los detalles de la inferior."
+},
+{
+"t": "img",
+"src": "reels-img/t1-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un programa no habla con el disco directamente: pide al sistema operativo, que sí conoce los detalles del hardware.",
+"say": "Mira esta figura del tema. Un programa no habla con el disco directamente: pide al sistema operativo, que sí conoce los detalles del hardware."
 },
 {
 "t": "steps",
@@ -170,6 +204,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con del programa a la ejecución."
+},
+{
+"t": "img",
+"src": "reels-img/t1-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen."
 },
 {
 "t": "steps",
@@ -257,16 +299,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Test de examen) ¿Cuál de las siguientes es cierta? a) Los autómatas son más flexibles y versátiles. b) Los basados en microprocesador son más robustos y estables. c) Un bus de campo ofrece altas prestaciones de velocidad y robustez. d) Ninguna. Y: «Los tipos de memoria primaria ordenados de mayor a menor velocidad de acceso son…» ✓ Ver solución paso a paso Autómatas: robustos y estables pero poco versátiles; micros: flexibles."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Test de examen) ¿Cuál de las siguientes es cierta? a) Los autómatas son más…",
-"Y: «Los tipos de memoria primaria ordenados de mayor a menor velocidad de acceso son…» ✓ Ver…",
-"Los buses de campo son robustos y de tiempo real, no de «altas prestaciones de velocidad»: la…"
+"Enunciado (Test de examen) ¿Cuál de las siguientes es cierta? a) Los autómatas…",
+"Y: «Los tipos de memoria primaria ordenados de mayor a menor velocidad de…",
+"Los buses de campo son robustos y de tiempo real, no de «altas prestaciones de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Test de examen) ¿Cuál de las siguientes es cierta? a) Los autómatas son más flexibles y versátiles. b) Los basados en microprocesador son más robustos y estables. c) Un bus de campo ofrece altas prestaciones de velocidad y robustez. d) Ninguna. La segunda: Y: «Los tipos de memoria primaria ordenados de mayor a menor velocidad de acceso son…» ✓ Ver solución paso a paso Autómatas: robustos y estables pero poco versátiles; micros: flexibles. Y la tercera: los buses de campo son robustos y de tiempo real, no de «altas prestaciones de velocidad»: la que mejor encaja con los apuntes es d (si el enunciado solo da a, b y «ninguna», es «ninguna»)."
+"say": "La primera idea es esta: enunciado (Test de examen) ¿Cuál de las siguientes es cierta? a) Los autómatas son más flexibles y versátiles. b) Los basados en microprocesador son más robustos y estables. c) Un bus de campo ofrece altas prestaciones de velocidad y robustez. d) Ninguna. La segunda: Y: «Los tipos de memoria primaria ordenados de mayor a menor velocidad de acceso son…» ✓ Ver solución paso a paso Autómatas: robustos y estables pero poco versátiles; micros: flexibles. Y la tercera: los buses de campo son robustos y de tiempo real, no de «altas prestaciones de velocidad»: la que mejor encaja con los apuntes es d (si el enunciado solo da a, b y «ninguna», es «ninguna»).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Test de examen) ¿Cuál de las siguientes es cierta? a) Los autómatas son más…",
+"Y: «Los tipos de memoria primaria ordenados de mayor a menor velocidad de acceso son…» ✓ Ver…",
+"Los buses de campo son robustos y de tiempo real, no de «altas prestaciones de velocidad»: la…"
+]
 },
 {
 "t": "end",
@@ -296,16 +344,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de estructura del computador y representación de la información. Objetivo: Codificar información en binario, convertir entre bases 2, 8, 10 y 16, representar enteros (signo-magnitud, C1, C2, sesgo), detectar desbordamiento y manejar el estándar IEEE 754. Necesidad de codificar: el computador solo maneja bits; texto, números, sonido, imágenes e instrucciones son patrones de bits (códigos de E/S como ASCII y Unicode; detección de errores; compresión)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Estructura del computador y…",
 "items": [
-"Objetivo: Codificar información en binario, convertir entre bases 2, 8, 10 y 16, representar…",
-"Necesidad de codificar: el computador solo maneja bits; texto, números, sonido, imágenes e…",
-"Para m símbolos hacen falta n bits con 2^{n-1} Bases: (N=Σ a_{i}b^{i}; de decimal a base b por…"
+"Objetivo: Codificar información en binario, convertir entre bases 2, 8, 10 y…",
+"Necesidad de codificar: el computador solo maneja bits; texto, números, sonido…",
+"Para m símbolos hacen falta n bits con 2^{n-1} Bases: (N=Σ a_{i}b^{i}; de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Codificar información en binario, convertir entre bases 2, 8, 10 y 16, representar enteros (signo-magnitud, C1, C2, sesgo), detectar desbordamiento y manejar el estándar IEEE 754. La segunda: necesidad de codificar: el computador solo maneja bits; texto, números, sonido, imágenes e instrucciones son patrones de bits (códigos de E/S como ASCII y Unicode; detección de errores; compresión). Y la tercera: para m símbolos hacen falta n bits con 2^{n-1} Bases: (N=Σ a_{i}b^{i}; de decimal a base b por divisiones sucesivas; binario ↔ octal agrupando de 3 en 3 y binario ↔ hexadecimal de 4 en 4 (A3C5H = 1010 0011 1100 0101)."
+"say": "La primera idea es esta: objetivo: Codificar información en binario, convertir entre bases 2, 8, 10 y 16, representar enteros (signo-magnitud, C1, C2, sesgo), detectar desbordamiento y manejar el estándar IEEE 754. La segunda: necesidad de codificar: el computador solo maneja bits; texto, números, sonido, imágenes e instrucciones son patrones de bits (códigos de E/S como ASCII y Unicode; detección de errores; compresión). Y la tercera: para m símbolos hacen falta n bits con 2^{n-1} Bases: (N=Σ a_{i}b^{i}; de decimal a base b por divisiones sucesivas; binario ↔ octal agrupando de 3 en 3 y binario ↔ hexadecimal de 4 en 4 (A3C5H = 1010 0011 1100 0101).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Codificar información en binario, convertir entre bases 2, 8, 10 y 16, representar…",
+"Necesidad de codificar: el computador solo maneja bits; texto, números, sonido, imágenes e…",
+"Para m símbolos hacen falta n bits con 2^{n-1} Bases: (N=Σ a_{i}b^{i}; de decimal a base b por…"
+]
 },
 {
 "t": "end",
@@ -335,16 +389,30 @@ window.REELS = [
 "say": "Vamos con binario, hexadecimal y complemento a 2. Un número binario se lee con potencias de 2: 1011_{2}=8+2+1=11. Para pasar de decimal a binario, divide sucesivamente entre 2 y lee los restos de abajo arriba."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un byte tiene 8 bits: de 0 a 255. Cada grupo de 4 bits (nibble) es un dígito hexadecimal, por eso el hexadecimal resume muy bien el binario.",
+"say": "Mira esta figura del tema. Un byte tiene 8 bits: de 0 a 255. Cada grupo de 4 bits (nibble) es un dígito hexadecimal, por eso el hexadecimal resume muy bien el binario."
+},
+{
+"t": "mapa",
+"head": "Binario, hexadecimal y…",
 "items": [
 "Un número binario se lee con potencias de 2: 1011_{2}=8+2+1=11.",
-"Para pasar de decimal a binario, divide sucesivamente entre 2 y lee los restos de abajo arriba…",
-"El hexadecimal es solo una forma compacta: cada dígito hexa son 4 bits (A=1010, F=1111)."
+"Para pasar de decimal a binario, divide sucesivamente entre 2 y lee los restos…",
+"El hexadecimal es solo una forma compacta: cada dígito hexa son 4 bits (A=1010…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un número binario se lee con potencias de 2: 1011_{2}=8+2+1=11. La segunda: para pasar de decimal a binario, divide sucesivamente entre 2 y lee los restos de abajo arriba. Y la tercera: el hexadecimal es solo una forma compacta: cada dígito hexa son 4 bits (A=1010, F=1111)."
+"say": "La primera idea es esta: un número binario se lee con potencias de 2: 1011_{2}=8+2+1=11. La segunda: para pasar de decimal a binario, divide sucesivamente entre 2 y lee los restos de abajo arriba. Y la tercera: el hexadecimal es solo una forma compacta: cada dígito hexa son 4 bits (A=1010, F=1111).",
+"_head": "En pocas ideas",
+"_items": [
+"Un número binario se lee con potencias de 2: 1011_{2}=8+2+1=11.",
+"Para pasar de decimal a binario, divide sucesivamente entre 2 y lee los restos de abajo arriba…",
+"El hexadecimal es solo una forma compacta: cada dígito hexa son 4 bits (A=1010, F=1111)."
+]
 },
 {
 "t": "end",
@@ -374,16 +442,30 @@ window.REELS = [
 "say": "Vamos con desbordamiento y coma flotante. Si el resultado de una suma no cabe en los bits disponibles hay desbordamiento (overflow). En C2 se detecta cuando dos operandos del mismo signo dan un resultado de signo contrario."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Desbordamiento y coma flotante",
 "items": [
-"Si el resultado de una suma no cabe en los bits disponibles hay desbordamiento (overflow).",
-"En C2 se detecta cuando dos operandos del mismo signo dan un resultado de signo contrario.",
+"Si el resultado de una suma no cabe en los bits disponibles hay desbordamiento…",
+"En C2 se detecta cuando dos operandos del mismo signo dan un resultado de signo…",
 "El computador no avisa: simplemente se queda con los bits bajos."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si el resultado de una suma no cabe en los bits disponibles hay desbordamiento (overflow). La segunda: en C2 se detecta cuando dos operandos del mismo signo dan un resultado de signo contrario. Y la tercera: el computador no avisa: simplemente se queda con los bits bajos."
+"say": "La primera idea es esta: si el resultado de una suma no cabe en los bits disponibles hay desbordamiento (overflow). La segunda: en C2 se detecta cuando dos operandos del mismo signo dan un resultado de signo contrario. Y la tercera: el computador no avisa: simplemente se queda con los bits bajos.",
+"_head": "En pocas ideas",
+"_items": [
+"Si el resultado de una suma no cabe en los bits disponibles hay desbordamiento (overflow).",
+"En C2 se detecta cuando dos operandos del mismo signo dan un resultado de signo contrario.",
+"El computador no avisa: simplemente se queda con los bits bajos."
+]
 },
 {
 "t": "end",
@@ -411,6 +493,14 @@ window.REELS = [
 "d": 6,
 "cap": "Con n bits se representan 2^{n} valores: de 0 a 2^{n}-1 sin signo.",
 "say": "Vamos con representar números en binario. Con n bits se representan 2^{n} valores: de 0 a 2^{n}-1 sin signo."
+},
+{
+"t": "img",
+"src": "reels-img/t2-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: conversión a binario, a hexadecimal y a complemento a 2.",
+"say": "Mira esta figura del tema. Sube el paso: conversión a binario, a hexadecimal y a complemento a 2."
 },
 {
 "t": "steps",
@@ -527,6 +617,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t2-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El número se normaliza como 1,m × 2^k. El exponente se guarda con sesgo (+127) y la mantisa solo guarda la parte fraccionaria.",
+"say": "Mira esta figura del tema. El número se normaliza como 1,m × 2^k. El exponente se guarda con sesgo (+127) y la mantisa solo guarda la parte fraccionaria."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -574,6 +672,14 @@ window.REELS = [
 "say": "Vamos con decimal a binario paso a paso. El método de las divisiones sucesivas convierte un entero decimal a binario: se divide entre 2 hasta llegar a cociente 0 y los restos, leídos de abajo arriba, son los bits."
 },
 {
+"t": "img",
+"src": "reels-img/t2-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada paso hace una división y apunta su resto. Al final se lee la columna de restos de abajo arriba.",
+"say": "Mira esta figura del tema. Cada paso hace una división y apunta su resto. Al final se lee la columna de restos de abajo arriba."
+},
+{
 "t": "text",
 "head": "Cuidado",
 "body": "Leer los restos de arriba abajo: el primer resto es el bit menos significativo. Parar antes de que el cociente sea 0 y olvidar el último resto. Confundir la división entera con la real: en esta conversión el…",
@@ -607,16 +713,22 @@ window.REELS = [
 "say": "Vamos con binario, hexadecimal y complemento a 2. Un mismo patrón de bits puede interpretarse sin signo o con signo; el hexadecimal agrupa los bits de 4 en 4. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Binario, hexadecimal y…",
 "items": [
-"Un mismo patrón de bits puede interpretarse sin signo o con signo; el hexadecimal agrupa los…",
+"Un mismo patrón de bits puede interpretarse sin signo o con signo; el…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un mismo patrón de bits puede interpretarse sin signo o con signo; el hexadecimal agrupa los bits de 4 en 4. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: un mismo patrón de bits puede interpretarse sin signo o con signo; el hexadecimal agrupa los bits de 4 en 4. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Un mismo patrón de bits puede interpretarse sin signo o con signo; el hexadecimal agrupa los…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -646,16 +758,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de programación estructurada y algoritmia. Objetivo: Definir programa y algoritmo, distinguir paradigmas y niveles de lenguaje, aplicar las reglas de la programación estructurada, leer flujogramas y diagramas de estructura, y conocer léxico, sintaxis y semántica de C. Complejidad y abstracción: el software suma la complejidad del problema y la del computador; la abstracción separa lo esencial de lo accesorio: abstracción de datos (significado de los bits: tipos) y de control (estructuras de control y funciones)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Programación estructurada y…",
 "items": [
-"Objetivo: Definir programa y algoritmo, distinguir paradigmas y niveles de lenguaje, aplicar…",
-"Complejidad y abstracción: el software suma la complejidad del problema y la del computador…",
+"Objetivo: Definir programa y algoritmo, distinguir paradigmas y niveles de…",
+"Complejidad y abstracción: el software suma la complejidad del problema y la…",
 "Programa = secuencia finita de instrucciones = algoritmo + datos."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Definir programa y algoritmo, distinguir paradigmas y niveles de lenguaje, aplicar las reglas de la programación estructurada, leer flujogramas y diagramas de estructura, y conocer léxico, sintaxis y semántica de C. La segunda: complejidad y abstracción: el software suma la complejidad del problema y la del computador; la abstracción separa lo esencial de lo accesorio: abstracción de datos (significado de los bits: tipos) y de control (estructuras de control y funciones). Y la tercera: programa = secuencia finita de instrucciones = algoritmo + datos."
+"say": "La primera idea es esta: objetivo: Definir programa y algoritmo, distinguir paradigmas y niveles de lenguaje, aplicar las reglas de la programación estructurada, leer flujogramas y diagramas de estructura, y conocer léxico, sintaxis y semántica de C. La segunda: complejidad y abstracción: el software suma la complejidad del problema y la del computador; la abstracción separa lo esencial de lo accesorio: abstracción de datos (significado de los bits: tipos) y de control (estructuras de control y funciones). Y la tercera: programa = secuencia finita de instrucciones = algoritmo + datos.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Definir programa y algoritmo, distinguir paradigmas y niveles de lenguaje, aplicar…",
+"Complejidad y abstracción: el software suma la complejidad del problema y la del computador…",
+"Programa = secuencia finita de instrucciones = algoritmo + datos."
+]
 },
 {
 "t": "end",
@@ -685,16 +803,22 @@ window.REELS = [
 "say": "Vamos con del problema al algoritmo. Un algoritmo es una secuencia finita y ordenada de pasos sin ambigüedad que resuelve un problema. Antes de escribir código conviene: (1) entender qué entra y qué debe salir, (2) resolver a mano un caso pequeño, (3) describir los pasos en pseudocódigo o diagrama de flujo y (4) traducir a C."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Del problema al algoritmo",
 "items": [
-"Un algoritmo es una secuencia finita y ordenada de pasos sin ambigüedad que resuelve un…",
-"Antes de escribir código conviene: (1) entender qué entra y qué debe salir , (2) resolver a…",
-"La programación estructurada demuestra que basta combinar tres estructuras: secuencia …"
+"Un algoritmo es una secuencia finita y ordenada de pasos sin ambigüedad que…",
+"Antes de escribir código conviene: (1) entender qué entra y qué debe salir …",
+"La programación estructurada demuestra que basta combinar tres estructuras…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un algoritmo es una secuencia finita y ordenada de pasos sin ambigüedad que resuelve un problema. La segunda: antes de escribir código conviene: (1) entender qué entra y qué debe salir, (2) resolver a mano un caso pequeño, (3) describir los pasos en pseudocódigo o diagrama de flujo y (4) traducir a C. Y la tercera: la programación estructurada demuestra que basta combinar tres estructuras: secuencia, selección (si/si no) e iteración (mientras)."
+"say": "La primera idea es esta: un algoritmo es una secuencia finita y ordenada de pasos sin ambigüedad que resuelve un problema. La segunda: antes de escribir código conviene: (1) entender qué entra y qué debe salir, (2) resolver a mano un caso pequeño, (3) describir los pasos en pseudocódigo o diagrama de flujo y (4) traducir a C. Y la tercera: la programación estructurada demuestra que basta combinar tres estructuras: secuencia, selección (si/si no) e iteración (mientras).",
+"_head": "En pocas ideas",
+"_items": [
+"Un algoritmo es una secuencia finita y ordenada de pasos sin ambigüedad que resuelve un…",
+"Antes de escribir código conviene: (1) entender qué entra y qué debe salir , (2) resolver a…",
+"La programación estructurada demuestra que basta combinar tres estructuras: secuencia …"
+]
 },
 {
 "t": "end",
@@ -724,16 +848,30 @@ window.REELS = [
 "say": "Vamos con traza de un algoritmo y su coste. La herramienta que más puntos da en examen es la traza : una tabla donde, línea a línea, anotas el valor de cada variable. Si dominas la traza, puedes predecir la salida de cualquier programa y encontrar sus errores."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Combinándolas (y anidándolas) se expresa cualquier algoritmo. La condición es siempre una pregunta de sí o no.",
+"say": "Mira esta figura del tema. Combinándolas (y anidándolas) se expresa cualquier algoritmo. La condición es siempre una pregunta de sí o no."
+},
+{
+"t": "mapa",
+"head": "Traza de un algoritmo y su coste",
 "items": [
-"La herramienta que más puntos da en examen es la traza : una tabla donde, línea a línea…",
-"Si dominas la traza, puedes predecir la salida de cualquier programa y encontrar sus errores.",
+"La herramienta que más puntos da en examen es la traza : una tabla donde, línea…",
+"Si dominas la traza, puedes predecir la salida de cualquier programa y…",
 "El coste se estima contando cuántas veces se ejecuta la operación más repetida."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la herramienta que más puntos da en examen es la traza : una tabla donde, línea a línea, anotas el valor de cada variable. La segunda: si dominas la traza, puedes predecir la salida de cualquier programa y encontrar sus errores. Y la tercera: el coste se estima contando cuántas veces se ejecuta la operación más repetida."
+"say": "La primera idea es esta: la herramienta que más puntos da en examen es la traza : una tabla donde, línea a línea, anotas el valor de cada variable. La segunda: si dominas la traza, puedes predecir la salida de cualquier programa y encontrar sus errores. Y la tercera: el coste se estima contando cuántas veces se ejecuta la operación más repetida.",
+"_head": "En pocas ideas",
+"_items": [
+"La herramienta que más puntos da en examen es la traza : una tabla donde, línea a línea…",
+"Si dominas la traza, puedes predecir la salida de cualquier programa y encontrar sus errores.",
+"El coste se estima contando cuántas veces se ejecuta la operación más repetida."
+]
 },
 {
 "t": "end",
@@ -848,6 +986,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con a = 7 y b = 3 el rombo responde «sí» y mayor vale 7. Probar el diagrama con casos pequeños detecta errores de lógica antes de escribir código.",
+"say": "Mira esta figura del tema. Con a = 7 y b = 3 el rombo responde «sí» y mayor vale 7. Probar el diagrama con casos pequeños detecta errores de lógica antes de escribir código."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -895,15 +1041,28 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Test de examen) «Con respecto al diagrama de estructura: a) es muy utilizado en la POO; b) permite diseñar una base de datos; c) cambia la notación según el lenguaje; d) todas son falsas.» Y: «¿Cuál es falsa sobre el concepto de algoritmo? … c) debe tener al menos una salida y al menos una entrada; d) debe tener al menos una salida pero puede no tener ninguna entrada.» ✓ Ver solución paso a paso El diagrama de estructura es propio del diseño estructurado, no de la POO ni de las BD, y su notación no depende del lenguaje: d. Sobre el algoritmo, la falsa es c (no hay restricción sobre las entradas)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Test de examen) «Con respecto al diagrama de estructura: a) es muy utilizado en la…",
+"Enunciado (Test de examen) «Con respecto al diagrama de estructura: a) es muy…",
 "Sobre el algoritmo, la falsa es c (no hay restricción sobre las entradas)."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Test de examen) «Con respecto al diagrama de estructura: a) es muy utilizado en la POO; b) permite diseñar una base de datos; c) cambia la notación según el lenguaje; d) todas son falsas.» Y: «¿Cuál es falsa sobre el concepto de algoritmo? … c) debe tener al menos una salida y al menos una entrada; d) debe tener al menos una salida pero puede no tener ninguna entrada.» ✓ Ver solución paso a paso El diagrama de estructura es propio del diseño estructurado, no de la POO ni de las BD, y su notación no depende del lenguaje: d. La segunda: sobre el algoritmo, la falsa es c (no hay restricción sobre las entradas)."
+"say": "La primera idea es esta: enunciado (Test de examen) «Con respecto al diagrama de estructura: a) es muy utilizado en la POO; b) permite diseñar una base de datos; c) cambia la notación según el lenguaje; d) todas son falsas.» Y: «¿Cuál es falsa sobre el concepto de algoritmo? … c) debe tener al menos una salida y al menos una entrada; d) debe tener al menos una salida pero puede no tener ninguna entrada.» ✓ Ver solución paso a paso El diagrama de estructura es propio del diseño estructurado, no de la POO ni de las BD, y su notación no depende del lenguaje: d. La segunda: sobre el algoritmo, la falsa es c (no hay restricción sobre las entradas).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Test de examen) «Con respecto al diagrama de estructura: a) es muy utilizado en la…",
+"Sobre el algoritmo, la falsa es c (no hay restricción sobre las entradas)."
+]
 },
 {
 "t": "end",
@@ -932,16 +1091,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de tipos de datos primitivos y entrada/salida. Objetivo: Declarar variables y constantes, usar los tipos primitivos de C, los operadores y su precedencia, las conversiones implícitas y explícitas, y las funciones printf/scanf con sus formatos. Un tipo de dato define el conjunto de valores y las operaciones."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Predice el resultado antes de destaparlo: es la pregunta 3-7 de cualquier test.",
+"say": "Mira esta figura del tema. Predice el resultado antes de destaparlo: es la pregunta 3-7 de cualquier test."
+},
+{
+"t": "mapa",
+"head": "Tipos de datos primitivos y…",
 "items": [
-"Objetivo: Declarar variables y constantes, usar los tipos primitivos de C, los operadores y su…",
+"Objetivo: Declarar variables y constantes, usar los tipos primitivos de C, los…",
 "Un tipo de dato define el conjunto de valores y las operaciones.",
-"Primitivos de C: char (1 byte), short , int , long , float , double , void ; compuestos…"
+"Primitivos de C: char (1 byte), short , int , long , float , double , void …"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Declarar variables y constantes, usar los tipos primitivos de C, los operadores y su precedencia, las conversiones implícitas y explícitas, y las funciones printf/scanf con sus formatos. La segunda: un tipo de dato define el conjunto de valores y las operaciones. Y la tercera: primitivos de C: char (1 byte), short, int, long, float, double, void; compuestos: vectores, estructuras, uniones, punteros, enumerados."
+"say": "La primera idea es esta: objetivo: Declarar variables y constantes, usar los tipos primitivos de C, los operadores y su precedencia, las conversiones implícitas y explícitas, y las funciones printf/scanf con sus formatos. La segunda: un tipo de dato define el conjunto de valores y las operaciones. Y la tercera: primitivos de C: char (1 byte), short, int, long, float, double, void; compuestos: vectores, estructuras, uniones, punteros, enumerados.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Declarar variables y constantes, usar los tipos primitivos de C, los operadores y su…",
+"Un tipo de dato define el conjunto de valores y las operaciones.",
+"Primitivos de C: char (1 byte), short , int , long , float , double , void ; compuestos…"
+]
 },
 {
 "t": "end",
@@ -971,16 +1144,30 @@ window.REELS = [
 "say": "Vamos con tipos de datos y por qué importan. Cada variable en C tiene un tipo que decide cuántos bytes ocupa y cómo se interpretan sus bits: char (1 byte), int (normalmente 4), float (4) y double (8). Con enteros, la división trunca : 7/2 vale 3."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Elegir el tipo es un compromiso: float ocupa la mitad que double pero solo garantiza unas 7 cifras significativas.",
+"say": "Mira esta figura del tema. Elegir el tipo es un compromiso: float ocupa la mitad que double pero solo garantiza unas 7 cifras significativas."
+},
+{
+"t": "mapa",
+"head": "Tipos de datos y por qué…",
 "items": [
-"Cada variable en C tiene un tipo que decide cuántos bytes ocupa y cómo se interpretan sus…",
+"Cada variable en C tiene un tipo que decide cuántos bytes ocupa y cómo se…",
 "Con enteros, la división trunca : 7/2 vale 3.",
 "Si algún operando es real, la operación se hace en real: 7/2.0 vale 3,5."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cada variable en C tiene un tipo que decide cuántos bytes ocupa y cómo se interpretan sus bits: char (1 byte), int (normalmente 4), float (4) y double (8). La segunda: con enteros, la división trunca : 7/2 vale 3. Y la tercera: si algún operando es real, la operación se hace en real: 7/2.0 vale 3,5."
+"say": "La primera idea es esta: cada variable en C tiene un tipo que decide cuántos bytes ocupa y cómo se interpretan sus bits: char (1 byte), int (normalmente 4), float (4) y double (8). La segunda: con enteros, la división trunca : 7/2 vale 3. Y la tercera: si algún operando es real, la operación se hace en real: 7/2.0 vale 3,5.",
+"_head": "En pocas ideas",
+"_items": [
+"Cada variable en C tiene un tipo que decide cuántos bytes ocupa y cómo se interpretan sus…",
+"Con enteros, la división trunca : 7/2 vale 3.",
+"Si algún operando es real, la operación se hace en real: 7/2.0 vale 3,5."
+]
 },
 {
 "t": "end",
@@ -1010,16 +1197,22 @@ window.REELS = [
 "say": "Vamos con entrada y salida con formato. printf usa especificadores: %d entero, %f real, %c carácter, %s cadena. Con modificadores: %5.2f = ancho 5 y 2 decimales; %-5d = alineado a la izquierda; %05d = relleno con ceros."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Entrada y salida con formato",
 "items": [
 "printf usa especificadores: %d entero, %f real, %c carácter, %s cadena.",
-"Con modificadores: %5.2f = ancho 5 y 2 decimales; %-5d = alineado a la izquierda; %05d =…",
-"scanf necesita la dirección de la variable ( &x ) y el especificador exacto: %d para int , %lf…"
+"Con modificadores: %5.2f = ancho 5 y 2 decimales; %-5d = alineado a la…",
+"scanf necesita la dirección de la variable ( &x ) y el especificador exacto: %d…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: printf usa especificadores: %d entero, %f real, %c carácter, %s cadena. La segunda: con modificadores: %5.2f = ancho 5 y 2 decimales; %-5d = alineado a la izquierda; %05d = relleno con ceros. Y la tercera: scanf necesita la dirección de la variable ( &x ) y el especificador exacto: %d para int, %lf para double."
+"say": "La primera idea es esta: printf usa especificadores: %d entero, %f real, %c carácter, %s cadena. La segunda: con modificadores: %5.2f = ancho 5 y 2 decimales; %-5d = alineado a la izquierda; %05d = relleno con ceros. Y la tercera: scanf necesita la dirección de la variable ( &x ) y el especificador exacto: %d para int, %lf para double.",
+"_head": "En pocas ideas",
+"_items": [
+"printf usa especificadores: %d entero, %f real, %c carácter, %s cadena.",
+"Con modificadores: %5.2f = ancho 5 y 2 decimales; %-5d = alineado a la izquierda; %05d =…",
+"scanf necesita la dirección de la variable ( &x ) y el especificador exacto: %d para int , %lf…"
+]
 },
 {
 "t": "end",
@@ -1094,6 +1287,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con variables, constantes y expresiones."
+},
+{
+"t": "img",
+"src": "reels-img/t4-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Si el especificador no coincide con el tipo (por ejemplo %d con un float), el resultado es basura aunque el programa compile.",
+"say": "Mira esta figura del tema. Si el especificador no coincide con el tipo (por ejemplo %d con un float), el resultado es basura aunque el programa compile."
 },
 {
 "t": "steps",
@@ -1190,16 +1391,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de estructuras de control: selección y repetición. Objetivo: Resolver problemas con if, if-else, switch, while, do-while y for, anidar y apilar estructuras, validar entradas con bucles y evitar break/continue. Selección: única ( if ), con alternativa ( if-else, cadenas else if ) y múltiple ( switch(expr){case k: … break; default: …}, solo con enteros/char; sin break cae al siguiente case)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "while y for comprueban antes de entrar; do-while comprueba al salir. La flecha inferior es la vuelta al principio del bucle.",
+"say": "Mira esta figura del tema. while y for comprueban antes de entrar; do-while comprueba al salir. La flecha inferior es la vuelta al principio del bucle."
+},
+{
+"t": "mapa",
+"head": "Estructuras de control…",
 "items": [
-"Objetivo: Resolver problemas con if, if-else, switch, while, do-while y for, anidar y apilar…",
-"Selección: única ( if ), con alternativa ( if-else , cadenas else if ) y múltiple (…",
-"Repetición : while (evalúa antes, 0 o más veces), do-while (evalúa después, al menos una vez…"
+"Objetivo: Resolver problemas con if, if-else, switch, while, do-while y for…",
+"Selección: única ( if ), con alternativa ( if-else , cadenas else if ) y…",
+"Repetición : while (evalúa antes, 0 o más veces), do-while (evalúa después, al…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Resolver problemas con if, if-else, switch, while, do-while y for, anidar y apilar estructuras, validar entradas con bucles y evitar break/continue. La segunda: selección: única ( if ), con alternativa ( if-else, cadenas else if ) y múltiple ( switch(expr){case k: … break; default: …}, solo con enteros/char; sin break cae al siguiente case). Y la tercera: repetición : while (evalúa antes, 0 o más veces), do-while (evalúa después, al menos una vez: ideal para menús y para validar entradas ), for(ini; cond; inc) (contadores conocidos). break sale del bucle y continue salta a la siguiente iteración: evitarlos con banderas."
+"say": "La primera idea es esta: objetivo: Resolver problemas con if, if-else, switch, while, do-while y for, anidar y apilar estructuras, validar entradas con bucles y evitar break/continue. La segunda: selección: única ( if ), con alternativa ( if-else, cadenas else if ) y múltiple ( switch(expr){case k: … break; default: …}, solo con enteros/char; sin break cae al siguiente case). Y la tercera: repetición : while (evalúa antes, 0 o más veces), do-while (evalúa después, al menos una vez: ideal para menús y para validar entradas ), for(ini; cond; inc) (contadores conocidos). break sale del bucle y continue salta a la siguiente iteración: evitarlos con banderas.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Resolver problemas con if, if-else, switch, while, do-while y for, anidar y apilar…",
+"Selección: única ( if ), con alternativa ( if-else , cadenas else if ) y múltiple (…",
+"Repetición : while (evalúa antes, 0 o más veces), do-while (evalúa después, al menos una vez…"
+]
 },
 {
 "t": "end",
@@ -1229,8 +1444,16 @@ window.REELS = [
 "say": "Vamos con selección: if, else y switch. if (cond) {…} else {…} ejecuta un bloque u otro según una condición. Un valor distinto de 0 es «verdadero»."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "if sin else se salta el bloque cuando la condición es falsa; if-else siempre ejecuta exactamente una de las dos ramas; switch elige entre varios…",
+"say": "Mira esta figura del tema. if sin else se salta el bloque cuando la condición es falsa; if-else siempre ejecuta exactamente una de las dos ramas; switch elige entre varios valores enteros."
+},
+{
+"t": "mapa",
+"head": "Selección: if, else y switch",
 "items": [
 "if (cond) {…} else {…} ejecuta un bloque u otro según una condición.",
 "Un valor distinto de 0 es «verdadero».",
@@ -1238,7 +1461,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: if (cond) {…} else {…} ejecuta un bloque u otro según una condición. La segunda: un valor distinto de 0 es «verdadero». Y la tercera: combina condiciones con && (y), || (o) y !"
+"say": "La primera idea es esta: if (cond) {…} else {…} ejecuta un bloque u otro según una condición. La segunda: un valor distinto de 0 es «verdadero». Y la tercera: combina condiciones con && (y), || (o) y !",
+"_head": "En pocas ideas",
+"_items": [
+"if (cond) {…} else {…} ejecuta un bloque u otro según una condición.",
+"Un valor distinto de 0 es «verdadero».",
+"Combina condiciones con && (y), || (o) y !"
+]
 },
 {
 "t": "end",
@@ -1268,8 +1497,8 @@ window.REELS = [
 "say": "Vamos con repetición: while, do-while, for. Elige el bucle por la pregunta: ¿sé cuántas vueltas? → for. ¿Repito mientras se cumpla algo, quizá ninguna vez? → while."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Repetición: while, do-while, for",
 "items": [
 "Elige el bucle por la pregunta: ¿sé cuántas vueltas? → for .",
 "¿Repito mientras se cumpla algo, quizá ninguna vez? → while .",
@@ -1277,7 +1506,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: elige el bucle por la pregunta: ¿sé cuántas vueltas? → for. La segunda: ¿Repito mientras se cumpla algo, quizá ninguna vez? → while. Y la tercera: ¿Debe ejecutarse al menos una vez (p. ej., validar una entrada)? → do-while."
+"say": "La primera idea es esta: elige el bucle por la pregunta: ¿sé cuántas vueltas? → for. La segunda: ¿Repito mientras se cumpla algo, quizá ninguna vez? → while. Y la tercera: ¿Debe ejecutarse al menos una vez (p. ej., validar una entrada)? → do-while.",
+"_head": "En pocas ideas",
+"_items": [
+"Elige el bucle por la pregunta: ¿sé cuántas vueltas? → for .",
+"¿Repito mientras se cumpla algo, quizá ninguna vez? → while .",
+"¿Debe ejecutarse al menos una vez (p. ej., validar una entrada)? → do-while ."
+]
 },
 {
 "t": "end",
@@ -1305,6 +1540,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con selección: elegir un camino."
+},
+{
+"t": "img",
+"src": "reels-img/t5-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen."
 },
 {
 "t": "steps",
@@ -1448,16 +1691,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de tipos estructurados de datos: vectores, matrices y cadenas. Objetivo: Declarar y recorrer vectores y matrices, pasarlos a funciones, buscar (lineal y binaria), ordenar (burbuja) y manejar cadenas de caracteres. Un vector almacena secuencialmente en memoria una cantidad fija de elementos del mismo tipo, accesibles por índice de 0 a tamaño−1: int v[10]; float a[100]; char s[3]={'d','5','*'}; short serie[]={1,3,6};."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Como las celdas son del mismo tamaño, el ordenador calcula la dirección del elemento i multiplicando. La matriz se guarda fila a fila.",
+"say": "Mira esta figura del tema. Como las celdas son del mismo tamaño, el ordenador calcula la dirección del elemento i multiplicando. La matriz se guarda fila a fila."
+},
+{
+"t": "mapa",
+"head": "Tipos estructurados de datos…",
 "items": [
-"Objetivo: Declarar y recorrer vectores y matrices, pasarlos a funciones, buscar (lineal y…",
-"Un vector almacena secuencialmente en memoria una cantidad fija de elementos del mismo tipo…",
+"Objetivo: Declarar y recorrer vectores y matrices, pasarlos a funciones, buscar…",
+"Un vector almacena secuencialmente en memoria una cantidad fija de elementos…",
 "Son estructuras estáticas (no crecen); C no comprueba los límites."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Declarar y recorrer vectores y matrices, pasarlos a funciones, buscar (lineal y binaria), ordenar (burbuja) y manejar cadenas de caracteres. La segunda: un vector almacena secuencialmente en memoria una cantidad fija de elementos del mismo tipo, accesibles por índice de 0 a tamaño−1: int v[10]; float a[100]; char s[3]={'d','5','*'}; short serie[]={1,3,6};. Y la tercera: son estructuras estáticas (no crecen); C no comprueba los límites."
+"say": "La primera idea es esta: objetivo: Declarar y recorrer vectores y matrices, pasarlos a funciones, buscar (lineal y binaria), ordenar (burbuja) y manejar cadenas de caracteres. La segunda: un vector almacena secuencialmente en memoria una cantidad fija de elementos del mismo tipo, accesibles por índice de 0 a tamaño−1: int v[10]; float a[100]; char s[3]={'d','5','*'}; short serie[]={1,3,6};. Y la tercera: son estructuras estáticas (no crecen); C no comprueba los límites.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Declarar y recorrer vectores y matrices, pasarlos a funciones, buscar (lineal y…",
+"Un vector almacena secuencialmente en memoria una cantidad fija de elementos del mismo tipo…",
+"Son estructuras estáticas (no crecen); C no comprueba los límites."
+]
 },
 {
 "t": "end",
@@ -1487,16 +1744,30 @@ window.REELS = [
 "say": "Vamos con vectores y matrices: la memoria como una fila de cajas. Un vector int v[6] reserva 6 enteros contiguos, numerados de 0 a 5. Acceder a v[6] es un error (C no lo comprueba: lee o escribe memoria ajena)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las funciones de recorren la cadena hasta encontrar el \\0; si falta, siguen leyendo memoria ajena.",
+"say": "Mira esta figura del tema. Las funciones de recorren la cadena hasta encontrar el \\0; si falta, siguen leyendo memoria ajena."
+},
+{
+"t": "mapa",
+"head": "Vectores y matrices: la memoria…",
 "items": [
 "Un vector int v[6] reserva 6 enteros contiguos, numerados de 0 a 5 .",
 "Acceder a v[6] es un error (C no lo comprueba: lee o escribe memoria ajena).",
-"Se recorre con un for ; el patrón fundamental es el de máximo : inicializar con el primer…"
+"Se recorre con un for ; el patrón fundamental es el de máximo : inicializar con…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un vector int v[6] reserva 6 enteros contiguos, numerados de 0 a 5. La segunda: acceder a v[6] es un error (C no lo comprueba: lee o escribe memoria ajena). Y la tercera: se recorre con un for; el patrón fundamental es el de máximo : inicializar con el primer elemento y comparar con el resto."
+"say": "La primera idea es esta: un vector int v[6] reserva 6 enteros contiguos, numerados de 0 a 5. La segunda: acceder a v[6] es un error (C no lo comprueba: lee o escribe memoria ajena). Y la tercera: se recorre con un for; el patrón fundamental es el de máximo : inicializar con el primer elemento y comparar con el resto.",
+"_head": "En pocas ideas",
+"_items": [
+"Un vector int v[6] reserva 6 enteros contiguos, numerados de 0 a 5 .",
+"Acceder a v[6] es un error (C no lo comprueba: lee o escribe memoria ajena).",
+"Se recorre con un for ; el patrón fundamental es el de máximo : inicializar con el primer…"
+]
 },
 {
 "t": "end",
@@ -1524,6 +1795,14 @@ window.REELS = [
 "d": 6,
 "cap": "Patrones: recorrer con for , sumar, buscar un máximo, buscar un valor, invertir, ordenar.",
 "say": "Vamos con vectores (arrays). Patrones: recorrer con for, sumar, buscar un máximo, buscar un valor, invertir, ordenar."
+},
+{
+"t": "img",
+"src": "reels-img/t6-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen."
 },
 {
 "t": "steps",
@@ -1665,16 +1944,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de abstracción funcional: funciones, paso de parámetros, recursividad y punteros. Objetivo: Diseñar programas modulares a partir de un diagrama de estructura, declarar, definir e invocar funciones, pasar parámetros por valor y por referencia con punteros, usar recursividad y entender la memoria de un programa en ejecución. Abstracción funcional: diseño descendente; un problema se descompone en módulos (diagrama de estructura) que serán funciones: una función hace una sola tarea, alta cohesión, bajo acoplamiento."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Abstracción funcional…",
 "items": [
-"Objetivo: Diseñar programas modulares a partir de un diagrama de estructura, declarar, definir…",
-"Abstracción funcional: diseño descendente; un problema se descompone en módulos (diagrama de…",
-"Función : bloque con nombre que acepta valores de entrada y produce (opcionalmente) un valor…"
+"Objetivo: Diseñar programas modulares a partir de un diagrama de estructura…",
+"Abstracción funcional: diseño descendente; un problema se descompone en módulos…",
+"Función : bloque con nombre que acepta valores de entrada y produce…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Diseñar programas modulares a partir de un diagrama de estructura, declarar, definir e invocar funciones, pasar parámetros por valor y por referencia con punteros, usar recursividad y entender la memoria de un programa en ejecución. La segunda: abstracción funcional: diseño descendente; un problema se descompone en módulos (diagrama de estructura) que serán funciones: una función hace una sola tarea, alta cohesión, bajo acoplamiento. Y la tercera: función : bloque con nombre que acepta valores de entrada y produce (opcionalmente) un valor de salida; caja negra reutilizable; toda aplicación tiene main; bibliotecas (<math.h>, <stdio.h>)."
+"say": "La primera idea es esta: objetivo: Diseñar programas modulares a partir de un diagrama de estructura, declarar, definir e invocar funciones, pasar parámetros por valor y por referencia con punteros, usar recursividad y entender la memoria de un programa en ejecución. La segunda: abstracción funcional: diseño descendente; un problema se descompone en módulos (diagrama de estructura) que serán funciones: una función hace una sola tarea, alta cohesión, bajo acoplamiento. Y la tercera: función : bloque con nombre que acepta valores de entrada y produce (opcionalmente) un valor de salida; caja negra reutilizable; toda aplicación tiene main; bibliotecas (<math.h>, <stdio.h>).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Diseñar programas modulares a partir de un diagrama de estructura, declarar, definir…",
+"Abstracción funcional: diseño descendente; un problema se descompone en módulos (diagrama de…",
+"Función : bloque con nombre que acepta valores de entrada y produce (opcionalmente) un valor…"
+]
 },
 {
 "t": "end",
@@ -1704,16 +1997,30 @@ window.REELS = [
 "say": "Vamos con funciones: dividir para vencer. Una función tiene prototipo (cómo se llama y qué recibe), definición (qué hace) y llamadas. Sirve para dar un nombre a un trozo de código, evitar repeticiones y poder probarlo por separado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "fact(1) devuelve 1 (caso base); los marcos se van deshaciendo y cada uno multiplica: 2·1 = 2 y 3·2 = 6.",
+"say": "Mira esta figura del tema. fact(1) devuelve 1 (caso base); los marcos se van deshaciendo y cada uno multiplica: 2·1 = 2 y 3·2 = 6."
+},
+{
+"t": "mapa",
+"head": "Funciones: dividir para vencer",
 "items": [
-"Una función tiene prototipo (cómo se llama y qué recibe), definición (qué hace) y llamadas .",
-"Sirve para dar un nombre a un trozo de código, evitar repeticiones y poder probarlo por…",
+"Una función tiene prototipo (cómo se llama y qué recibe), definición (qué hace)…",
+"Sirve para dar un nombre a un trozo de código, evitar repeticiones y poder…",
 "Si no devuelve nada, su tipo es void ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una función tiene prototipo (cómo se llama y qué recibe), definición (qué hace) y llamadas. La segunda: sirve para dar un nombre a un trozo de código, evitar repeticiones y poder probarlo por separado. Y la tercera: si no devuelve nada, su tipo es void."
+"say": "La primera idea es esta: una función tiene prototipo (cómo se llama y qué recibe), definición (qué hace) y llamadas. La segunda: sirve para dar un nombre a un trozo de código, evitar repeticiones y poder probarlo por separado. Y la tercera: si no devuelve nada, su tipo es void.",
+"_head": "En pocas ideas",
+"_items": [
+"Una función tiene prototipo (cómo se llama y qué recibe), definición (qué hace) y llamadas .",
+"Sirve para dar un nombre a un trozo de código, evitar repeticiones y poder probarlo por…",
+"Si no devuelve nada, su tipo es void ."
+]
 },
 {
 "t": "end",
@@ -1743,16 +2050,30 @@ window.REELS = [
 "say": "Vamos con punteros y recursividad. Un puntero es una variable que guarda una dirección. &x es «dirección de x»; *p es «lo que hay en la dirección p». Aritmética: p+1 apunta al siguiente elemento (avanza sizeof bytes)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Escribir a través de p cambia la variable x porque p apunta a ella: tras *p = 9, x vale 9 aunque no la hayamos nombrado.",
+"say": "Mira esta figura del tema. Escribir a través de p cambia la variable x porque p apunta a ella: tras *p = 9, x vale 9 aunque no la hayamos nombrado."
+},
+{
+"t": "mapa",
+"head": "Punteros y recursividad",
 "items": [
-"Un puntero es una variable que guarda una dirección . &x es «dirección de x»; *p es «lo que…",
+"Un puntero es una variable que guarda una dirección . &x es «dirección de x»…",
 "Aritmética: p+1 apunta al siguiente elemento (avanza sizeof bytes).",
 "Una función es recursiva si se llama a sí misma."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un puntero es una variable que guarda una dirección. &x es «dirección de x»; *p es «lo que hay en la dirección p». La segunda: aritmética: p+1 apunta al siguiente elemento (avanza sizeof bytes). Y la tercera: una función es recursiva si se llama a sí misma."
+"say": "La primera idea es esta: un puntero es una variable que guarda una dirección. &x es «dirección de x»; *p es «lo que hay en la dirección p». La segunda: aritmética: p+1 apunta al siguiente elemento (avanza sizeof bytes). Y la tercera: una función es recursiva si se llama a sí misma.",
+"_head": "En pocas ideas",
+"_items": [
+"Un puntero es una variable que guarda una dirección . &x es «dirección de x»; *p es «lo que…",
+"Aritmética: p+1 apunta al siguiente elemento (avanza sizeof bytes).",
+"Una función es recursiva si se llama a sí misma."
+]
 },
 {
 "t": "end",
@@ -1944,16 +2265,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de conceptos básicos de sistemas operativos. Objetivo: Definir sistema operativo, describir la BIOS y el arranque, las funciones del SO y la gestión de procesos, memoria (virtual, localidad), entrada/salida (interrupciones) y archivos. Windows, UNIX (multitarea y multiusuario), macOS (UNIX de Apple), Linux."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Conceptos básicos de sistemas…",
 "items": [
-"Objetivo: Definir sistema operativo, describir la BIOS y el arranque, las funciones del SO y…",
-"Sistema operativo: programa que actúa como interfaz entre el usuario y el hardware; conjunto…",
+"Objetivo: Definir sistema operativo, describir la BIOS y el arranque, las…",
+"Sistema operativo: programa que actúa como interfaz entre el usuario y el…",
 "Windows, UNIX (multitarea y multiusuario), macOS (UNIX de Apple), Linux."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Definir sistema operativo, describir la BIOS y el arranque, las funciones del SO y la gestión de procesos, memoria (virtual, localidad), entrada/salida (interrupciones) y archivos. La segunda: sistema operativo: programa que actúa como interfaz entre el usuario y el hardware; conjunto de programas y datos que ayudan a crear y ejecutar otros programas; conjunto de programas que gestionan los recursos, optimizan su uso y resuelven conflictos (las tres definiciones son válidas). Y la tercera: windows, UNIX (multitarea y multiusuario), macOS (UNIX de Apple), Linux."
+"say": "La primera idea es esta: objetivo: Definir sistema operativo, describir la BIOS y el arranque, las funciones del SO y la gestión de procesos, memoria (virtual, localidad), entrada/salida (interrupciones) y archivos. La segunda: sistema operativo: programa que actúa como interfaz entre el usuario y el hardware; conjunto de programas y datos que ayudan a crear y ejecutar otros programas; conjunto de programas que gestionan los recursos, optimizan su uso y resuelven conflictos (las tres definiciones son válidas). Y la tercera: windows, UNIX (multitarea y multiusuario), macOS (UNIX de Apple), Linux.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Definir sistema operativo, describir la BIOS y el arranque, las funciones del SO y…",
+"Sistema operativo: programa que actúa como interfaz entre el usuario y el hardware; conjunto…",
+"Windows, UNIX (multitarea y multiusuario), macOS (UNIX de Apple), Linux."
+]
 },
 {
 "t": "end",
@@ -1983,16 +2310,30 @@ window.REELS = [
 "say": "Vamos con qué hace un sistema operativo. El sistema operativo es el software que reparte los recursos (CPU, memoria, disco, dispositivos) entre los programas y ofrece una interfaz sencilla al usuario. Sus funciones principales: gestión de procesos (qué programa usa la CPU y cuándo), gestión de memoria (dónde vive cada proceso), sistema de archivos (cómo se organizan los datos en disco) y E/S (controladores de dispositivos)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada fichero se identifica por su ruta; la absoluta funciona desde cualquier sitio, la relativa depende de dónde estés.",
+"say": "Mira esta figura del tema. Cada fichero se identifica por su ruta; la absoluta funciona desde cualquier sitio, la relativa depende de dónde estés."
+},
+{
+"t": "mapa",
+"head": "Qué hace un sistema operativo",
 "items": [
-"El sistema operativo es el software que reparte los recursos (CPU, memoria, disco…",
-"Sus funciones principales: gestión de procesos (qué programa usa la CPU y cuándo), gestión de…",
-"Un proceso es un programa en ejecución; puede estar listo , ejecutando o bloqueado esperando…"
+"El sistema operativo es el software que reparte los recursos (CPU, memoria…",
+"Sus funciones principales: gestión de procesos (qué programa usa la CPU y…",
+"Un proceso es un programa en ejecución; puede estar listo , ejecutando o…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el sistema operativo es el software que reparte los recursos (CPU, memoria, disco, dispositivos) entre los programas y ofrece una interfaz sencilla al usuario. La segunda: sus funciones principales: gestión de procesos (qué programa usa la CPU y cuándo), gestión de memoria (dónde vive cada proceso), sistema de archivos (cómo se organizan los datos en disco) y E/S (controladores de dispositivos). Y la tercera: un proceso es un programa en ejecución; puede estar listo, ejecutando o bloqueado esperando una E/S."
+"say": "La primera idea es esta: el sistema operativo es el software que reparte los recursos (CPU, memoria, disco, dispositivos) entre los programas y ofrece una interfaz sencilla al usuario. La segunda: sus funciones principales: gestión de procesos (qué programa usa la CPU y cuándo), gestión de memoria (dónde vive cada proceso), sistema de archivos (cómo se organizan los datos en disco) y E/S (controladores de dispositivos). Y la tercera: un proceso es un programa en ejecución; puede estar listo, ejecutando o bloqueado esperando una E/S.",
+"_head": "En pocas ideas",
+"_items": [
+"El sistema operativo es el software que reparte los recursos (CPU, memoria, disco…",
+"Sus funciones principales: gestión de procesos (qué programa usa la CPU y cuándo), gestión de…",
+"Un proceso es un programa en ejecución; puede estar listo , ejecutando o bloqueado esperando…"
+]
 },
 {
 "t": "end",
@@ -2022,16 +2363,22 @@ window.REELS = [
 "say": "Vamos con planificación, memoria virtual y permisos. El planificador decide el orden de los procesos. FCFS (primero en llegar, primero en servirse) es simple pero injusto con los cortos; SJF (el más corto primero) minimiza el tiempo medio de espera; Round Robin da un turno ( quantum ) a cada uno por turnos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Planificación, memoria virtual…",
 "items": [
 "El planificador decide el orden de los procesos.",
-"FCFS (primero en llegar, primero en servirse) es simple pero injusto con los cortos; SJF (el…",
-"Con paginación , la memoria se divide en páginas de tamaño fijo; una dirección lógica se…"
+"FCFS (primero en llegar, primero en servirse) es simple pero injusto con los…",
+"Con paginación , la memoria se divide en páginas de tamaño fijo; una dirección…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el planificador decide el orden de los procesos. La segunda: FCFS (primero en llegar, primero en servirse) es simple pero injusto con los cortos; SJF (el más corto primero) minimiza el tiempo medio de espera; Round Robin da un turno ( quantum ) a cada uno por turnos. Y la tercera: con paginación, la memoria se divide en páginas de tamaño fijo; una dirección lógica se descompone en número de página y desplazamiento : página = dirección ÷ tamaño de página (cociente), desplazamiento = resto."
+"say": "La primera idea es esta: el planificador decide el orden de los procesos. La segunda: FCFS (primero en llegar, primero en servirse) es simple pero injusto con los cortos; SJF (el más corto primero) minimiza el tiempo medio de espera; Round Robin da un turno ( quantum ) a cada uno por turnos. Y la tercera: con paginación, la memoria se divide en páginas de tamaño fijo; una dirección lógica se descompone en número de página y desplazamiento : página = dirección ÷ tamaño de página (cociente), desplazamiento = resto.",
+"_head": "En pocas ideas",
+"_items": [
+"El planificador decide el orden de los procesos.",
+"FCFS (primero en llegar, primero en servirse) es simple pero injusto con los cortos; SJF (el…",
+"Con paginación , la memoria se divide en páginas de tamaño fijo; una dirección lógica se…"
+]
 },
 {
 "t": "end",
@@ -2098,6 +2445,14 @@ window.REELS = [
 "d": 6,
 "cap": "Algoritmos típicos: FCFS (por orden de llegada), SJF (el más corto primero, minimiza el tiempo medio de espera), Round-Robin (turnos de un quantum ).",
 "say": "Vamos con procesos y planificación. Algoritmos típicos: FCFS (por orden de llegada), SJF (el más corto primero, minimiza el tiempo medio de espera), Round-Robin (turnos de un quantum )."
+},
+{
+"t": "img",
+"src": "reels-img/t8-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un proceso alterna entre listo y ejecución según el planificador, y se bloquea cuando espera una operación de entrada/salida.",
+"say": "Mira esta figura del tema. Un proceso alterna entre listo y ejecución según el planificador, y se bloquea cuando espera una operación de entrada/salida."
 },
 {
 "t": "steps",
@@ -2228,16 +2583,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Test de examen) «¿Cuáles son problemas de interacción del SO con los dispositivos? a) diferencia de velocidad CPU-periférico, b) sincronización entre procesos concurrentes, c) disparidad de características, d) todas.» «¿Qué ventaja tiene la segmentación frente a la paginación?» «¿Cuál NO es función de la BIOS?» ✓ Ver solución paso a paso d (las tres son los problemas que enumeran los apuntes). Segmentación: reduce la fragmentación interna."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Test de examen) «¿Cuáles son problemas de interacción del SO con los dispositivos?…",
+"Enunciado (Test de examen) «¿Cuáles son problemas de interacción del SO con los…",
 "Segmentación: reduce la fragmentación interna .",
-"BIOS: la que NO es suya es resolver conflictos de acceso de los programas a los periféricos…"
+"BIOS: la que NO es suya es resolver conflictos de acceso de los programas a los…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Test de examen) «¿Cuáles son problemas de interacción del SO con los dispositivos? a) diferencia de velocidad CPU-periférico, b) sincronización entre procesos concurrentes, c) disparidad de características, d) todas.» «¿Qué ventaja tiene la segmentación frente a la paginación?» «¿Cuál NO es función de la BIOS?» ✓ Ver solución paso a paso d (las tres son los problemas que enumeran los apuntes). La segunda: segmentación: reduce la fragmentación interna. Y la tercera: BIOS: la que NO es suya es resolver conflictos de acceso de los programas a los periféricos (función del SO)."
+"say": "La primera idea es esta: enunciado (Test de examen) «¿Cuáles son problemas de interacción del SO con los dispositivos? a) diferencia de velocidad CPU-periférico, b) sincronización entre procesos concurrentes, c) disparidad de características, d) todas.» «¿Qué ventaja tiene la segmentación frente a la paginación?» «¿Cuál NO es función de la BIOS?» ✓ Ver solución paso a paso d (las tres son los problemas que enumeran los apuntes). La segunda: segmentación: reduce la fragmentación interna. Y la tercera: BIOS: la que NO es suya es resolver conflictos de acceso de los programas a los periféricos (función del SO).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Test de examen) «¿Cuáles son problemas de interacción del SO con los dispositivos?…",
+"Segmentación: reduce la fragmentación interna .",
+"BIOS: la que NO es suya es resolver conflictos de acceso de los programas a los periféricos…"
+]
 },
 {
 "t": "end",
@@ -2267,16 +2636,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de bases de datos relacionales y SQL. Objetivo: Explicar qué es una base de datos y un SGBD, los niveles de abstracción, los modelos de datos, el diagrama entidad-relación y su paso a tablas, claves primarias y ajenas con integridad referencial, y escribir consultas SQL (SELECT, JOIN, subconsultas, agregados) en SQLite. Base de datos: colección estructurada de datos que refleja objetos, relaciones y restricciones de una parcela del mundo real."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Alumno 1 aparece dos veces en Matrícula: una fila de alumno y varias de matrícula. La FK garantiza que todo id_al exista en Alumno.",
+"say": "Mira esta figura del tema. Alumno 1 aparece dos veces en Matrícula: una fila de alumno y varias de matrícula. La FK garantiza que todo id_al exista en Alumno."
+},
+{
+"t": "mapa",
+"head": "Bases de datos relacionales y…",
 "items": [
-"Objetivo: Explicar qué es una base de datos y un SGBD, los niveles de abstracción, los modelos…",
-"Base de datos: colección estructurada de datos que refleja objetos, relaciones y restricciones…",
-"SGBD : software de propósito general para crear y manipular BD (MySQL, Oracle, PostgreSQL, SQL…"
+"Objetivo: Explicar qué es una base de datos y un SGBD, los niveles de…",
+"Base de datos: colección estructurada de datos que refleja objetos, relaciones…",
+"SGBD : software de propósito general para crear y manipular BD (MySQL, Oracle…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Explicar qué es una base de datos y un SGBD, los niveles de abstracción, los modelos de datos, el diagrama entidad-relación y su paso a tablas, claves primarias y ajenas con integridad referencial, y escribir consultas SQL (SELECT, JOIN, subconsultas, agregados) en SQLite. La segunda: base de datos: colección estructurada de datos que refleja objetos, relaciones y restricciones de una parcela del mundo real. Y la tercera: SGBD : software de propósito general para crear y manipular BD (MySQL, Oracle, PostgreSQL, SQL Server, SQLite en prácticas)."
+"say": "La primera idea es esta: objetivo: Explicar qué es una base de datos y un SGBD, los niveles de abstracción, los modelos de datos, el diagrama entidad-relación y su paso a tablas, claves primarias y ajenas con integridad referencial, y escribir consultas SQL (SELECT, JOIN, subconsultas, agregados) en SQLite. La segunda: base de datos: colección estructurada de datos que refleja objetos, relaciones y restricciones de una parcela del mundo real. Y la tercera: SGBD : software de propósito general para crear y manipular BD (MySQL, Oracle, PostgreSQL, SQL Server, SQLite en prácticas).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Explicar qué es una base de datos y un SGBD, los niveles de abstracción, los modelos…",
+"Base de datos: colección estructurada de datos que refleja objetos, relaciones y restricciones…",
+"SGBD : software de propósito general para crear y manipular BD (MySQL, Oracle, PostgreSQL, SQL…"
+]
 },
 {
 "t": "end",
@@ -2306,16 +2689,22 @@ window.REELS = [
 "say": "Vamos con pensar en tablas: modelo relacional. Una base de datos relacional guarda la información en tablas (filas = registros, columnas = atributos). La clave primaria identifica cada fila sin repeticiones; una clave foránea es un atributo que apunta a la clave primaria de otra tabla y expresa la relación entre ambas (un puerto lo gana un ciclista)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Pensar en tablas: modelo…",
 "items": [
-"Una base de datos relacional guarda la información en tablas (filas = registros, columnas =…",
-"La clave primaria identifica cada fila sin repeticiones; una clave foránea es un atributo que…",
-"La integridad referencial impide referenciar filas que no existen; al borrar el padre, la…"
+"Una base de datos relacional guarda la información en tablas (filas =…",
+"La clave primaria identifica cada fila sin repeticiones; una clave foránea es…",
+"La integridad referencial impide referenciar filas que no existen; al borrar el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una base de datos relacional guarda la información en tablas (filas = registros, columnas = atributos). La segunda: la clave primaria identifica cada fila sin repeticiones; una clave foránea es un atributo que apunta a la clave primaria de otra tabla y expresa la relación entre ambas (un puerto lo gana un ciclista). Y la tercera: la integridad referencial impide referenciar filas que no existen; al borrar el padre, la regla puede ser CASCADE (borra hijos) o NO ACTION (lo prohíbe si hay hijos)."
+"say": "La primera idea es esta: una base de datos relacional guarda la información en tablas (filas = registros, columnas = atributos). La segunda: la clave primaria identifica cada fila sin repeticiones; una clave foránea es un atributo que apunta a la clave primaria de otra tabla y expresa la relación entre ambas (un puerto lo gana un ciclista). Y la tercera: la integridad referencial impide referenciar filas que no existen; al borrar el padre, la regla puede ser CASCADE (borra hijos) o NO ACTION (lo prohíbe si hay hijos).",
+"_head": "En pocas ideas",
+"_items": [
+"Una base de datos relacional guarda la información en tablas (filas = registros, columnas =…",
+"La clave primaria identifica cada fila sin repeticiones; una clave foránea es un atributo que…",
+"La integridad referencial impide referenciar filas que no existen; al borrar el padre, la…"
+]
 },
 {
 "t": "end",
@@ -2345,16 +2734,30 @@ window.REELS = [
 "say": "Vamos con SELECT: el patrón en cinco cláusulas. Casi toda consulta de examen sigue el esqueleto SELECT columnas FROM tablas WHERE condiciones GROUP BY agrupación HAVING condición de grupo. Dos tablas en el FROM se enlazan con una condición del WHERE sobre la clave foránea ( join ); sin ella sale el producto cartesiano."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura ejecuta lo mismo que tú trazarías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "SELECT: el patrón en cinco…",
 "items": [
-"Casi toda consulta de examen sigue el esqueleto SELECT columnas FROM tablas WHERE condiciones…",
-"Dos tablas en el FROM se enlazan con una condición del WHERE sobre la clave foránea ( join )…",
-"Subconsultas: para comparar con agregados ( > (SELECT AVG(…)) ) y para negación ( NOT IN )."
+"Casi toda consulta de examen sigue el esqueleto SELECT columnas FROM tablas…",
+"Dos tablas en el FROM se enlazan con una condición del WHERE sobre la clave…",
+"Subconsultas: para comparar con agregados ( > (SELECT AVG(…)) ) y para negación…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: casi toda consulta de examen sigue el esqueleto SELECT columnas FROM tablas WHERE condiciones GROUP BY agrupación HAVING condición de grupo. La segunda: dos tablas en el FROM se enlazan con una condición del WHERE sobre la clave foránea ( join ); sin ella sale el producto cartesiano. Y la tercera: subconsultas: para comparar con agregados ( > (SELECT AVG(…)) ) y para negación ( NOT IN )."
+"say": "La primera idea es esta: casi toda consulta de examen sigue el esqueleto SELECT columnas FROM tablas WHERE condiciones GROUP BY agrupación HAVING condición de grupo. La segunda: dos tablas en el FROM se enlazan con una condición del WHERE sobre la clave foránea ( join ); sin ella sale el producto cartesiano. Y la tercera: subconsultas: para comparar con agregados ( > (SELECT AVG(…)) ) y para negación ( NOT IN ).",
+"_head": "En pocas ideas",
+"_items": [
+"Casi toda consulta de examen sigue el esqueleto SELECT columnas FROM tablas WHERE condiciones…",
+"Dos tablas en el FROM se enlazan con una condición del WHERE sobre la clave foránea ( join )…",
+"Subconsultas: para comparar con agregados ( > (SELECT AVG(…)) ) y para negación ( NOT IN )."
+]
 },
 {
 "t": "end",
@@ -2421,6 +2824,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con SQL: las consultas, en el orden en que se piensan."
+},
+{
+"t": "img",
+"src": "reels-img/t9-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se filtran las filas con WHERE y se proyectan las columnas con SELECT; el orden en que se escribe no es el orden en que se evalúa (primero FROM…",
+"say": "Mira esta figura del tema. Se filtran las filas con WHERE y se proyectan las columnas con SELECT; el orden en que se escribe no es el orden en que se evalúa (primero FROM, luego WHERE)."
 },
 {
 "t": "steps",
