@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Informática Aplicada</a><span class="sep">›</span><span>UD1 Sistemas informáticos</span><span class="sep">›</span><span>T1 · Introducción a los sistemas informáticos</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">UD1 Sistemas informáticos</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a aria-current="page" class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los sistemas informáticos</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Estructura del computador y representación de la información</a>
 <div class="grp">UD2 Programación en C</div>
@@ -162,6 +164,13 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c2);--tcs:var(--c2s)">
 <div class="sh"><span aria-hidden="true" class="badge">1</span><div class="shx"><p class="kick">UD1 Sistemas informáticos · Tema 1</p><h2 id="t1">Introducción a los sistemas informáticos</h2><div class="tags"><span class="tag">UD1 Sistemas informáticos</span><span class="tag">Teoría (test)</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Hardware, software y el ciclo de ejecución:</b> Un computador es una máquina que ejecuta un programa (software) sobre unos circuitos (hardware).</li><li><b>Unidades de información y órdenes de magnitud:</b> El bit es la unidad mínima (0 o 1); un byte son 8 bits.</li><li><b>Qué es un sistema informático:</b> Un sistema informático son capas que se apoyan unas en otras.</li><li><b>Lo que tienes que saber:</b> Niveles: electrónico → máquina → sistema operativo → lenguajes → aplicación.</li></ul><div class="go"><a href="reels.html#r-t1-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t01"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 2 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">b / B</td><td>«bit / byte»</td><td>bit y byte (1 B = 8 b).</td></tr>
+<tr><td class="sym">KiB / KB</td><td>«kibibyte / kilobyte»</td><td>Kibibyte (1024 B) frente a kilobyte (1000 B).</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-01">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Explicar la evolución histórica, los niveles conceptuales de un ordenador, los tipos de sistemas informáticos (industriales incluidos), la arquitectura de von Neumann y la secuencia de funcionamiento de la CPU.</p><p class="run"><b>Historia:</b> (pregunta de la lista): Babbage (máquina de diferencias 1830 y máquina analítica: entrada por tarjetas, procesador, unidad de control, salida y memoria), Ada Lovelace (primer programa, números de Bernoulli), ENIAC en los 40 (recableado = programa), UNIVAC I (1951, primer comercial de von Neumann), el PC en los 80 y los sistemas operativos multitarea y multiusuario con interfaz gráfica. Turing ayudó a descifrar Enigma.</p>
 <p class="run"><b>Niveles conceptuales:</b> de menor a mayor abstracción: electrónico (puertas, tensiones 0/3,5 V, bits), máquina (arquitectura von Neumann, microprogramación), sistema operativo (interfaz hardware-software, gestiona recursos), lenguajes de programación (compilados como C, interpretados como Basic; léxico, sintaxis, semántica) y aplicación (lo que ve el usuario).</p>
 <p class="run"><b>Tipos de sistemas informáticos:</b> de propósito general (PC) y de propósito específico: diseño propio, basados en bus industrial (buses de campo como Profibus, abiertos, robustos, tiempo real) y comerciales: microcontrolador (sistema cerrado, PIC 16F873), basados en PC empotrado (ensamblador/C) y autómatas programables (PLC, muy robustos y estables, poca capacidad de cómputo y versatilidad; SIMATIC de Siemens con sensores y actuadores).</p>
